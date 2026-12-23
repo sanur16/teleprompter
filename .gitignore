@@ -1,0 +1,9 @@
+recordings/
+node_modules/
+.env
+.env.*
+.DS_Store
+*.log
+*.mp4
+*.webm
+*.mov
